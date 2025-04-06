@@ -7,6 +7,10 @@ Download [mpv](https://sourceforge.net/projects/mpv-player-windows/files/64bit-v
 Go to the top of this page and click the green button "Code." Download ZIP and extract the portable_config folder, then put it in your mpv folder.
 ![image](https://github.com/user-attachments/assets/2713cccc-64c2-4d36-a429-925f187dc129)
 
+Put your [YouTube API key](https://developers.google.com/youtube/v3/getting-started) in uosc_youtube_search.lua script.
+
+# Tips
+
 Basic binds are: RIGHT CLICK-play/pause, F-fullscreen, SPACE-pause, DOUBLE LEFT CLICK-toggle fullscreen, MOUSE WHEEL UP/DOWN-adjust volume, and a few more... (Edit keybinds in portable_config/input.conf).
 Using demanding shaders/upscalers for the first time (Anime4K/FSRCNNX) can delay/drop frames at first and even mess with audio (because of video-sync=display-resample). It gets much better when shader cache is made + when you restart your PC.
 
@@ -16,8 +20,8 @@ If you see ringing/flickering (I don't know the correct term) like in anime (the
 
 If media resolution matches screen resolution and you want it "sharper" you can use the adaptive-sharpen shaders. If screen resolution is bigger than media resolution, try FSRCNNX/RAVU/Anime4K, and if it's still not sharp enough, add adaptive-sharpen.
 
-Put your [YouTube API key](https://developers.google.com/youtube/v3/getting-started) in uosc_youtube_search.lua script.
-
-If you'd like Discord rich presence to show mpv as your Discord status, I recommend this [script](https://github.com/cniw/mpv-discordRPC).
-
 Binds from scripts will not work by default because of input-default-bindings=no. Either put the binds manually in input.conf or change any instance of "mp.add_keybinding" into "mp.add_forced_keybinding."
+
+# Discord rich presence
+
+I recommend https://github.com/cniw/mpv-discordRPC.
