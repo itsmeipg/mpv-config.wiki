@@ -24,4 +24,4 @@ Binds from scripts will not work by default because of input-default-bindings=no
 
 # Discord rich presence
 
-I recommend https://github.com/cniw/mpv-discordRPC.
+I recommend https://github.com/ungive/discord-music-presence.
